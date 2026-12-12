@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<options>
+  <option option_id="fdjsPpmRetentionDays" edit_format="spinbox" data_type="unsigned_integer" advanced="0">
+    <default_value>90</default_value>
+    <edit_format_params>min=0</edit_format_params>
+    <relation group_id="fdjsPpm" display_order="20"/>
+  </option>
+  <option option_id="fdjsPpmLogIp" edit_format="onoff" data_type="boolean" advanced="0">
+    <default_value>1</default_value>
+    <relation group_id="fdjsPpm" display_order="30"/>
+  </option>
+  <option option_id="fdjsPpmPurgeIps" edit_format="onoff" data_type="boolean" advanced="0">
+    <default_value>0</default_value>
+    <relation group_id="fdjsPpm" display_order="31"/>
+  </option>
+  <option option_id="fdjsPpmDetectPhone" edit_format="onoff" data_type="boolean" advanced="0">
+    <default_value>1</default_value>
+    <relation group_id="fdjsPpm" display_order="40"/>
+  </option>
+  <option option_id="fdjsPpmDetectEmail" edit_format="onoff" data_type="boolean" advanced="0">
+    <default_value>1</default_value>
+    <relation group_id="fdjsPpm" display_order="41"/>
+  </option>
+  <option option_id="fdjsPpmDetectSocial" edit_format="onoff" data_type="boolean" advanced="0">
+    <default_value>1</default_value>
+    <relation group_id="fdjsPpm" display_order="42"/>
+  </option>
+  <option option_id="fdjsPpmDetectLink" edit_format="onoff" data_type="boolean" advanced="0">
+    <default_value>1</default_value>
+    <relation group_id="fdjsPpm" display_order="43"/>
+  </option>
+  <option option_id="fdjsPpmDetectWords" edit_format="textbox" data_type="string" advanced="0">
+    <default_value></default_value>
+    <edit_format_params>rows=5</edit_format_params>
+    <relation group_id="fdjsPpm" display_order="44"/>
+  </option>
+  <option option_id="fdjsPpmDetectTurkish" edit_format="onoff" data_type="boolean" advanced="0">
+    <default_value>1</default_value>
+    <relation group_id="fdjsPpm" display_order="50"/>
+  </option>
+  <option option_id="fdjsPpmDetectEnglish" edit_format="onoff" data_type="boolean" advanced="0">
+    <default_value>1</default_value>
+    <relation group_id="fdjsPpm" display_order="51"/>
+  </option>
+</options>

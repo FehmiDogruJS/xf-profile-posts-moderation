@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="utf-8"?>
+<language title="Türkçe" date_format="j M Y" date_short_format="M 'y" date_short_recent_format="j M" time_format="H:i" currency_format="{value} {symbol}" week_start="1" decimal_point="," thousands_separator="." label_separator=":" comma_separator=", " ellipsis="..." parenthesis_open="(" parenthesis_close=")" language_code="tr-TR" text_direction="LTR" user_selectable="1" addon_id="fdjs/ProfilePostsModeration" base_version_id="2000070" export_version="2">
+  <phrase title="cron_entry.fdjsPpmPrune" addon_id="fdjs/ProfilePostsModeration" version_id="2000070" version_string="2.0.0"><![CDATA[Profil mesajı denetim kayıtlarını temizle]]></phrase>
+  <phrase title="fdjs_ppm_action_approve" addon_id="fdjs/ProfilePostsModeration" version_id="2000070" version_string="2.0.0"><![CDATA[Onayladı]]></phrase>
+  <phrase title="fdjs_ppm_action_date" addon_id="fdjs/ProfilePostsModeration" version_id="2000070" version_string="2.0.0"><![CDATA[İşlem]]></phrase>
+  <phrase title="fdjs_ppm_action_delete" addon_id="fdjs/ProfilePostsModeration" version_id="2000070" version_string="2.0.0"><![CDATA[Silme]]></phrase>
+  <phrase title="fdjs_ppm_action_edit" addon_id="fdjs/ProfilePostsModeration" version_id="2000070" version_string="2.0.0"><![CDATA[Düzenleme]]></phrase>
+  <phrase title="fdjs_ppm_action_note" addon_id="fdjs/ProfilePostsModeration" version_id="2000070" version_string="2.0.0"><![CDATA[Not]]></phrase>
+  <phrase title="fdjs_ppm_action_restore" addon_id="fdjs/ProfilePostsModeration" version_id="2000070" version_string="2.0.0"><![CDATA[Geri getirdi]]></phrase>
+  <phrase title="fdjs_ppm_action_warn" addon_id="fdjs/ProfilePostsModeration" version_id="2000070" version_string="2.0.0"><![CDATA[Uyardı]]></phrase>
+  <phrase title="fdjs_ppm_active" addon_id="fdjs/ProfilePostsModeration" version_id="2000070" version_string="2.0.0"><![CDATA[açık]]></phrase>
+  <phrase title="fdjs_ppm_actor" addon_id="fdjs/ProfilePostsModeration" version_id="2000070" version_string="2.0.0"><![CDATA[İşlemi yapan]]></phrase>
+  <phrase title="fdjs_ppm_add_note" addon_id="fdjs/ProfilePostsModeration" version_id="2000070" version_string="2.0.0"><![CDATA[Not ekle]]></phrase>
+  <phrase title="fdjs_ppm_added" addon_id="fdjs/ProfilePostsModeration" version_id="2000070" version_string="2.0.0"><![CDATA[eklenen]]></phrase>
+  <phrase title="fdjs_ppm_apply_filters" addon_id="fdjs/ProfilePostsModeration" version_id="2000070" version_string="2.0.0"><![CDATA[Filtrele]]></phrase>
+  <phrase title="fdjs_ppm_approve" addon_id="fdjs/ProfilePostsModeration" version_id="2000070" version_string="2.0.0"><![CDATA[Onayla]]></phrase>
+  <phrase title="fdjs_ppm_approve_selected" addon_id="fdjs/ProfilePostsModeration" version_id="2000070" version_string="2.0.0"><![CDATA[Seçilenleri onayla]]></phrase>
+  <phrase title="fdjs_ppm_author" addon_id="fdjs/ProfilePostsModeration" version_id="2000070" version_string="2.0.0"><![CDATA[Yazan]]></phrase>
+  <phrase title="fdjs_ppm_cannot_warn_user" addon_id="fdjs/ProfilePostsModeration" version_id="2000070" version_string="2.0.0"><![CDATA[Bu kullanıcı uyarılamıyor. Hesap silinmiş olabilir ya da uyarı verme izniniz olmayabilir.]]></phrase>
+  <phrase title="fdjs_ppm_changes" addon_id="fdjs/ProfilePostsModeration" version_id="2000070" version_string="2.0.0"><![CDATA[Değişiklikler]]></phrase>
+  <phrase title="fdjs_ppm_clear_filters" addon_id="fdjs/ProfilePostsModeration" version_id="2000070" version_string="2.0.0"><![CDATA[Filtreleri temizle]]></phrase>
+  <phrase title="fdjs_ppm_comment" addon_id="fdjs/ProfilePostsModeration" version_id="2000070" version_string="2.0.0"><![CDATA[Yorum]]></phrase>
+  <phrase title="fdjs_ppm_content_date" addon_id="fdjs/ProfilePostsModeration" version_id="2000070" version_string="2.0.0"><![CDATA[Gönderim]]></phrase>
+  <phrase title="fdjs_ppm_content_state_deleted" addon_id="fdjs/ProfilePostsModeration" version_id="2000070" version_string="2.0.0"><![CDATA[İçerik şu an silinmiş durumda.]]></phrase>
+  <phrase title="fdjs_ppm_content_state_missing" addon_id="fdjs/ProfilePostsModeration" version_id="2000070" version_string="2.0.0"><![CDATA[İçerik veritabanından tamamen kaldırılmış.]]></phrase>
+  <phrase title="fdjs_ppm_content_state_moderated" addon_id="fdjs/ProfilePostsModeration" version_id="2000070" version_string="2.0.0"><![CDATA[İçerik şu an onay bekliyor.]]></phrase>
+  <phrase title="fdjs_ppm_content_state_visible" addon_id="fdjs/ProfilePostsModeration" version_id="2000070" version_string="2.0.0"><![CDATA[İçerik şu an yayında.]]></phrase>
+  <phrase title="fdjs_ppm_current_text" addon_id="fdjs/ProfilePostsModeration" version_id="2000070" version_string="2.0.0"><![CDATA[Güncel metin]]></phrase>
+  <phrase title="fdjs_ppm_delete_reason" addon_id="fdjs/ProfilePostsModeration" version_id="2000070" version_string="2.0.0"><![CDATA[Silme nedeni]]></phrase>
+  <phrase title="fdjs_ppm_deleted_profile_posts" addon_id="fdjs/ProfilePostsModeration" version_id="2000070" version_string="2.0.0"><![CDATA[Silinen profil mesajları]]></phrase>
+  <phrase title="fdjs_ppm_deleted_text" addon_id="fdjs/ProfilePostsModeration" version_id="2000070" version_string="2.0.0"><![CDATA[Silinen metin]]></phrase>
+  <phrase title="fdjs_ppm_edit_history" addon_id="fdjs/ProfilePostsModeration" version_id="2000070" version_string="2.0.0"><![CDATA[Düzenleme geçmişi]]></phrase>
+  <phrase title="fdjs_ppm_edit_limit_reached" addon_id="fdjs/ProfilePostsModeration" version_id="2000070" version_string="2.0.0"><![CDATA[Bu içerik için düzenleme hakkınızı kullandınız.]]></phrase>
+  <phrase title="fdjs_ppm_edit_not_allowed" addon_id="fdjs/ProfilePostsModeration" version_id="2000070" version_string="2.0.0"><![CDATA[Profil mesajlarınızı ve yorumlarınızı düzenleme izniniz yok.]]></phrase>
+  <phrase title="fdjs_ppm_edit_number_x" addon_id="fdjs/ProfilePostsModeration" version_id="2000070" version_string="2.0.0"><![CDATA[{number}. düzenleme]]></phrase>
+  <phrase title="fdjs_ppm_edited_profile_posts" addon_id="fdjs/ProfilePostsModeration" version_id="2000070" version_string="2.0.0"><![CDATA[Düzenlenen profil mesajları]]></phrase>
+  <phrase title="fdjs_ppm_filter_any_action" addon_id="fdjs/ProfilePostsModeration" version_id="2000070" version_string="2.0.0"><![CDATA[Tüm işlemler]]></phrase>
+  <phrase title="fdjs_ppm_filter_any_status" addon_id="fdjs/ProfilePostsModeration" version_id="2000070" version_string="2.0.0"><![CDATA[Tüm durumlar]]></phrase>
+  <phrase title="fdjs_ppm_filter_any_type" addon_id="fdjs/ProfilePostsModeration" version_id="2000070" version_string="2.0.0"><![CDATA[Mesaj ve yorumlar]]></phrase>
+  <phrase title="fdjs_ppm_filter_author" addon_id="fdjs/ProfilePostsModeration" version_id="2000070" version_string="2.0.0"><![CDATA[Yazan kullanıcı]]></phrase>
+  <phrase title="fdjs_ppm_filter_from" addon_id="fdjs/ProfilePostsModeration" version_id="2000070" version_string="2.0.0"><![CDATA[Başlangıç tarihi]]></phrase>
+  <phrase title="fdjs_ppm_filter_moderator" addon_id="fdjs/ProfilePostsModeration" version_id="2000070" version_string="2.0.0"><![CDATA[Moderatör]]></phrase>
+  <phrase title="fdjs_ppm_filter_profile" addon_id="fdjs/ProfilePostsModeration" version_id="2000070" version_string="2.0.0"><![CDATA[Profil sahibi]]></phrase>
+  <phrase title="fdjs_ppm_filter_reviewer" addon_id="fdjs/ProfilePostsModeration" version_id="2000070" version_string="2.0.0"><![CDATA[İnceleyen moderatör]]></phrase>
+  <phrase title="fdjs_ppm_filter_suspicious_only" addon_id="fdjs/ProfilePostsModeration" version_id="2000070" version_string="2.0.0"><![CDATA[Sadece şüpheli içerikler]]></phrase>
+  <phrase title="fdjs_ppm_filter_to" addon_id="fdjs/ProfilePostsModeration" version_id="2000070" version_string="2.0.0"><![CDATA[Bitiş tarihi]]></phrase>
+  <phrase title="fdjs_ppm_filters" addon_id="fdjs/ProfilePostsModeration" version_id="2000070" version_string="2.0.0"><![CDATA[Filtrele]]></phrase>
+  <phrase title="fdjs_ppm_flag_email" addon_id="fdjs/ProfilePostsModeration" version_id="2000070" version_string="2.0.0"><![CDATA[E-posta]]></phrase>
+  <phrase title="fdjs_ppm_flag_link" addon_id="fdjs/ProfilePostsModeration" version_id="2000070" version_string="2.0.0"><![CDATA[Bağlantı]]></phrase>
+  <phrase title="fdjs_ppm_flag_phone" addon_id="fdjs/ProfilePostsModeration" version_id="2000070" version_string="2.0.0"><![CDATA[Telefon]]></phrase>
+  <phrase title="fdjs_ppm_flag_social" addon_id="fdjs/ProfilePostsModeration" version_id="2000070" version_string="2.0.0"><![CDATA[Sosyal medya]]></phrase>
+  <phrase title="fdjs_ppm_flag_word" addon_id="fdjs/ProfilePostsModeration" version_id="2000070" version_string="2.0.0"><![CDATA[Yasaklı kelime]]></phrase>
+  <phrase title="fdjs_ppm_log_pruned" addon_id="fdjs/ProfilePostsModeration" version_id="2000070" version_string="2.0.0"><![CDATA[Bu denetim kaydı saklama süresi dolduğu için silinmiş.]]></phrase>
+  <phrase title="fdjs_ppm_moderation_timeline" addon_id="fdjs/ProfilePostsModeration" version_id="2000070" version_string="2.0.0"><![CDATA[Moderasyon geçmişi]]></phrase>
+  <phrase title="fdjs_ppm_moderator_actions" addon_id="fdjs/ProfilePostsModeration" version_id="2000070" version_string="2.0.0"><![CDATA[Moderatör işlemleri]]></phrase>
+  <phrase title="fdjs_ppm_new_text" addon_id="fdjs/ProfilePostsModeration" version_id="2000070" version_string="2.0.0"><![CDATA[Yeni metin]]></phrase>
+  <phrase title="fdjs_ppm_newer" addon_id="fdjs/ProfilePostsModeration" version_id="2000070" version_string="2.0.0"><![CDATA[Daha yeni]]></phrase>
+  <phrase title="fdjs_ppm_newest" addon_id="fdjs/ProfilePostsModeration" version_id="2000070" version_string="2.0.0"><![CDATA[En yeni]]></phrase>
+  <phrase title="fdjs_ppm_no_actions" addon_id="fdjs/ProfilePostsModeration" version_id="2000070" version_string="2.0.0"><![CDATA[Gösterilecek moderatör işlemi yok.]]></phrase>
+  <phrase title="fdjs_ppm_no_entries" addon_id="fdjs/ProfilePostsModeration" version_id="2000070" version_string="2.0.0"><![CDATA[Bu listede kayıt yok.]]></phrase>
+  <phrase title="fdjs_ppm_no_selection" addon_id="fdjs/ProfilePostsModeration" version_id="2000070" version_string="2.0.0"><![CDATA[Herhangi bir kayıt seçmediniz.]]></phrase>
+  <phrase title="fdjs_ppm_note" addon_id="fdjs/ProfilePostsModeration" version_id="2000070" version_string="2.0.0"><![CDATA[Not]]></phrase>
+  <phrase title="fdjs_ppm_note_empty" addon_id="fdjs/ProfilePostsModeration" version_id="2000070" version_string="2.0.0"><![CDATA[Lütfen bir not yazın.]]></phrase>
+  <phrase title="fdjs_ppm_note_explain" addon_id="fdjs/ProfilePostsModeration" version_id="2000070" version_string="2.0.0"><![CDATA[Not diğer moderatörlere bu kayıtta ve düzenleme geçmişinde görünür.]]></phrase>
+  <phrase title="fdjs_ppm_note_optional" addon_id="fdjs/ProfilePostsModeration" version_id="2000070" version_string="2.0.0"><![CDATA[Not (isteğe bağlı)]]></phrase>
+  <phrase title="fdjs_ppm_note_too_long" addon_id="fdjs/ProfilePostsModeration" version_id="2000070" version_string="2.0.0"><![CDATA[Not en fazla {max} karakter olabilir.]]></phrase>
+  <phrase title="fdjs_ppm_notes" addon_id="fdjs/ProfilePostsModeration" version_id="2000070" version_string="2.0.0"><![CDATA[Moderatör notları]]></phrase>
+  <phrase title="fdjs_ppm_old_text" addon_id="fdjs/ProfilePostsModeration" version_id="2000070" version_string="2.0.0"><![CDATA[Eski metin]]></phrase>
+  <phrase title="fdjs_ppm_older" addon_id="fdjs/ProfilePostsModeration" version_id="2000070" version_string="2.0.0"><![CDATA[Daha eski]]></phrase>
+  <phrase title="fdjs_ppm_pending" addon_id="fdjs/ProfilePostsModeration" version_id="2000070" version_string="2.0.0"><![CDATA[Bekleyen]]></phrase>
+  <phrase title="fdjs_ppm_profile" addon_id="fdjs/ProfilePostsModeration" version_id="2000070" version_string="2.0.0"><![CDATA[Profil]]></phrase>
+  <phrase title="fdjs_ppm_profile_post" addon_id="fdjs/ProfilePostsModeration" version_id="2000070" version_string="2.0.0"><![CDATA[Profil mesajı]]></phrase>
+  <phrase title="fdjs_ppm_pruning_logs" addon_id="fdjs/ProfilePostsModeration" version_id="2000070" version_string="2.0.0"><![CDATA[Profil mesajı denetim kayıtları temizleniyor]]></phrase>
+  <phrase title="fdjs_ppm_removed" addon_id="fdjs/ProfilePostsModeration" version_id="2000070" version_string="2.0.0"><![CDATA[silinen]]></phrase>
+  <phrase title="fdjs_ppm_restore" addon_id="fdjs/ProfilePostsModeration" version_id="2000070" version_string="2.0.0"><![CDATA[Geri getir]]></phrase>
+  <phrase title="fdjs_ppm_restore_confirm_delete" addon_id="fdjs/ProfilePostsModeration" version_id="2000070" version_string="2.0.0"><![CDATA[Bu silinmiş içerik yeniden yayına alınacak. Devam etmek istiyor musunuz?]]></phrase>
+  <phrase title="fdjs_ppm_restore_confirm_edit" addon_id="fdjs/ProfilePostsModeration" version_id="2000070" version_string="2.0.0"><![CDATA[İçerik bu düzenlemeden önceki metne döndürülecek. Devam etmek istiyor musunuz?]]></phrase>
+  <phrase title="fdjs_ppm_restore_failed_content_missing" addon_id="fdjs/ProfilePostsModeration" version_id="2000070" version_string="2.0.0"><![CDATA[İçerik artık mevcut değil, eski metne döndürülemedi.]]></phrase>
+  <phrase title="fdjs_ppm_restore_failed_parent_missing" addon_id="fdjs/ProfilePostsModeration" version_id="2000070" version_string="2.0.0"><![CDATA[Yorumun bağlı olduğu profil mesajı artık mevcut değil, yorum geri getirilemedi.]]></phrase>
+  <phrase title="fdjs_ppm_restore_failed_profile_missing" addon_id="fdjs/ProfilePostsModeration" version_id="2000070" version_string="2.0.0"><![CDATA[Mesajın yazıldığı üye profili artık mevcut değil.]]></phrase>
+  <phrase title="fdjs_ppm_reviewed" addon_id="fdjs/ProfilePostsModeration" version_id="2000070" version_string="2.0.0"><![CDATA[İncelenen]]></phrase>
+  <phrase title="fdjs_ppm_reviewer" addon_id="fdjs/ProfilePostsModeration" version_id="2000070" version_string="2.0.0"><![CDATA[İnceleyen]]></phrase>
+  <phrase title="fdjs_ppm_save_note" addon_id="fdjs/ProfilePostsModeration" version_id="2000070" version_string="2.0.0"><![CDATA[Notu kaydet]]></phrase>
+  <phrase title="fdjs_ppm_select_all" addon_id="fdjs/ProfilePostsModeration" version_id="2000070" version_string="2.0.0"><![CDATA[Tümünü seç]]></phrase>
+  <phrase title="fdjs_ppm_staff_bar" addon_id="fdjs/ProfilePostsModeration" version_id="2000070" version_string="2.0.0"><![CDATA[Profil mesajı denetimi]]></phrase>
+  <phrase title="fdjs_ppm_status_approved" addon_id="fdjs/ProfilePostsModeration" version_id="2000070" version_string="2.0.0"><![CDATA[Onaylandı]]></phrase>
+  <phrase title="fdjs_ppm_status_pending" addon_id="fdjs/ProfilePostsModeration" version_id="2000070" version_string="2.0.0"><![CDATA[Bekliyor]]></phrase>
+  <phrase title="fdjs_ppm_status_restored" addon_id="fdjs/ProfilePostsModeration" version_id="2000070" version_string="2.0.0"><![CDATA[Geri getirildi]]></phrase>
+  <phrase title="fdjs_ppm_status_warned" addon_id="fdjs/ProfilePostsModeration" version_id="2000070" version_string="2.0.0"><![CDATA[Uyarıldı]]></phrase>
+  <phrase title="fdjs_ppm_title" addon_id="fdjs/ProfilePostsModeration" version_id="2000070" version_string="2.0.0"><![CDATA[Profil Mesajları Denetimi]]></phrase>
+  <phrase title="fdjs_ppm_toggle_view" addon_id="fdjs/ProfilePostsModeration" version_id="2000070" version_string="2.0.0"><![CDATA[Farklar / yan yana görünüm]]></phrase>
+  <phrase title="fdjs_ppm_unknown" addon_id="fdjs/ProfilePostsModeration" version_id="2000070" version_string="2.0.0"><![CDATA[Bilinmiyor]]></phrase>
+  <phrase title="fdjs_ppm_user_x_not_found" addon_id="fdjs/ProfilePostsModeration" version_id="2000070" version_string="2.0.0"><![CDATA["{name}" adında bir kullanıcı bulunamadı.]]></phrase>
+  <phrase title="fdjs_ppm_view_content" addon_id="fdjs/ProfilePostsModeration" version_id="2000070" version_string="2.0.0"><![CDATA[İçeriği görüntüle]]></phrase>
+  <phrase title="fdjs_ppm_warn" addon_id="fdjs/ProfilePostsModeration" version_id="2000070" version_string="2.0.0"><![CDATA[Uyar]]></phrase>
+  <phrase title="option.fdjsPpmDetectEmail" addon_id="fdjs/ProfilePostsModeration" version_id="2000070" version_string="2.0.0"><![CDATA[Şüpheli: e-posta adresi]]></phrase>
+  <phrase title="option.fdjsPpmDetectEnglish" addon_id="fdjs/ProfilePostsModeration" version_id="2000070" version_string="2.0.0"><![CDATA[İngilizce kalıpları kullan]]></phrase>
+  <phrase title="option.fdjsPpmDetectLink" addon_id="fdjs/ProfilePostsModeration" version_id="2000070" version_string="2.0.0"><![CDATA[Şüpheli: bağlantı]]></phrase>
+  <phrase title="option.fdjsPpmDetectPhone" addon_id="fdjs/ProfilePostsModeration" version_id="2000070" version_string="2.0.0"><![CDATA[Şüpheli: telefon numarası]]></phrase>
+  <phrase title="option.fdjsPpmDetectSocial" addon_id="fdjs/ProfilePostsModeration" version_id="2000070" version_string="2.0.0"><![CDATA[Şüpheli: sosyal medya / mesajlaşma]]></phrase>
+  <phrase title="option.fdjsPpmDetectTurkish" addon_id="fdjs/ProfilePostsModeration" version_id="2000070" version_string="2.0.0"><![CDATA[Türkçe kalıpları kullan]]></phrase>
+  <phrase title="option.fdjsPpmDetectWords" addon_id="fdjs/ProfilePostsModeration" version_id="2000070" version_string="2.0.0"><![CDATA[Şüpheli: yasaklı kelimeler]]></phrase>
+  <phrase title="option.fdjsPpmLogIp" addon_id="fdjs/ProfilePostsModeration" version_id="2000070" version_string="2.0.0"><![CDATA[Denetim kayıtlarında IP adresini sakla]]></phrase>
+  <phrase title="option.fdjsPpmPurgeIps" addon_id="fdjs/ProfilePostsModeration" version_id="2000070" version_string="2.0.0"><![CDATA[Mevcut kayıtlardaki IP adreslerini temizle]]></phrase>
+  <phrase title="option.fdjsPpmRetentionDays" addon_id="fdjs/ProfilePostsModeration" version_id="2000070" version_string="2.0.0"><![CDATA[Kayıt saklama süresi (gün)]]></phrase>
+  <phrase title="option_explain.fdjsPpmDetectEmail" addon_id="fdjs/ProfilePostsModeration" version_id="2000070" version_string="2.0.0"><![CDATA["ad@site.com" ve "ad (at) site (dot) com" gibi gizlenmiş yazımları, ayrıca gmail, hotmail gibi sağlayıcı adlarını işaretler.]]></phrase>
+  <phrase title="option_explain.fdjsPpmDetectEnglish" addon_id="fdjs/ProfilePostsModeration" version_id="2000070" version_string="2.0.0"><![CDATA[Kuzey Amerika ve İngiltere telefon biçimleri, İngilizce yazılmış rakamlar ("five five five..."), e-postalarda "at" / "dot" ve kısa kısaltmalar için İngilizce bağlam ("add me on ig", "my snap is ...").]]></phrase>
+  <phrase title="option_explain.fdjsPpmDetectLink" addon_id="fdjs/ProfilePostsModeration" version_id="2000070" version_string="2.0.0"><![CDATA[Bağlantıları ve "site.com" gibi alan adlarını işaretler.]]></phrase>
+  <phrase title="option_explain.fdjsPpmDetectPhone" addon_id="fdjs/ProfilePostsModeration" version_id="2000070" version_string="2.0.0"><![CDATA[Boşluk veya tireyle bölünmüş ve yazıyla yazılmış rakamlar dahil telefon numaralarını işaretler. + ya da 00 ile başlayan uluslararası numaralar her zaman aranır; ülkeye özel biçimler aşağıdaki dil seçeneklerine bağlıdır.]]></phrase>
+  <phrase title="option_explain.fdjsPpmDetectSocial" addon_id="fdjs/ProfilePostsModeration" version_id="2000070" version_string="2.0.0"><![CDATA[WhatsApp, Telegram, Instagram, Snapchat, Discord vb. adlarını ve @kullanıcıadı biçimini işaretler. "wp", "ig", "dc" gibi kısaltmalar yalnızca iletişim bağlamında ("ig: ad", "wp'den yaz") işaretlenir.]]></phrase>
+  <phrase title="option_explain.fdjsPpmDetectTurkish" addon_id="fdjs/ProfilePostsModeration" version_id="2000070" version_string="2.0.0"><![CDATA[Türkiye telefon biçimleri, Türkçe yazılmış rakamlar ("sıfır beş..."), e-postalarda "nokta" / "et" ve kısa kısaltmalar için Türkçe bağlam ("wp'den yaz"). "fb" (genelde Fenerbahçe) ve "tw" işaretlenmez.]]></phrase>
+  <phrase title="option_explain.fdjsPpmDetectWords" addon_id="fdjs/ProfilePostsModeration" version_id="2000070" version_string="2.0.0"><![CDATA[Her satıra bir kelime veya ifade. Büyük/küçük harf fark etmez; kelimenin metnin herhangi bir yerinde geçmesi yeterlidir.]]></phrase>
+  <phrase title="option_explain.fdjsPpmLogIp" addon_id="fdjs/ProfilePostsModeration" version_id="2000070" version_string="2.0.0"><![CDATA[Kapalıyken yeni kayıtlara IP adresi yazılmaz.]]></phrase>
+  <phrase title="option_explain.fdjsPpmPurgeIps" addon_id="fdjs/ProfilePostsModeration" version_id="2000070" version_string="2.0.0"><![CDATA[Açıkken saatlik görev, kayıtlardaki IP adreslerini küçük partilerle siler. IP kaydını tamamen bırakmak için yukarıdaki seçenekle birlikte kullanın.]]></phrase>
+  <phrase title="option_explain.fdjsPpmRetentionDays" addon_id="fdjs/ProfilePostsModeration" version_id="2000070" version_string="2.0.0"><![CDATA[Bu süreden eski denetim kayıtları küçük partiler halinde otomatik silinir. 0 = hiç silme.]]></phrase>
+  <phrase title="option_group.fdjsPpm" addon_id="fdjs/ProfilePostsModeration" version_id="2000070" version_string="2.0.0"><![CDATA[Profil Mesajları Denetimi]]></phrase>
+  <phrase title="option_group_description.fdjsPpm" addon_id="fdjs/ProfilePostsModeration" version_id="2000070" version_string="2.0.0"><![CDATA[Silinen ve düzenlenen profil mesajlarının denetim ayarları.]]></phrase>
+  <phrase title="permission.profilePost_fdjsPpmEditLimit" addon_id="fdjs/ProfilePostsModeration" version_id="2000070" version_string="2.0.0"><![CDATA[Profil mesajı / yorum düzenleme hakkı]]></phrase>
+  <phrase title="permission.profilePost_fdjsPpmModerate" addon_id="fdjs/ProfilePostsModeration" version_id="2000070" version_string="2.0.0"><![CDATA[Profil mesajları denetim sayfasını kullan]]></phrase>
+  <phrase title="permission.profilePost_fdjsPpmViewActions" addon_id="fdjs/ProfilePostsModeration" version_id="2000070" version_string="2.0.0"><![CDATA[Profil mesajı denetiminde moderatör işlem geçmişini görüntüle]]></phrase>
+</language>

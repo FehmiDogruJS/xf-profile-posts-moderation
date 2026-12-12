@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<template_modifications>
+  <modification type="public" template="PAGE_CONTAINER" modification_key="fdjs_ppm_staff_bar_link" description="Moderatör araçları menüsüne Profil mesajı denetimi bağlantısı" execution_order="10" enabled="1" action="str_replace">
+    <find><![CDATA[<!--[XF:mod_tools_menu:bottom]-->]]></find>
+    <replace><![CDATA[<xf:if is="$xf.visitor.hasPermission('profilePost', 'fdjsPpmModerate')">
+											<a href="{{ link('pp-moderation') }}" class="menu-linkRow">{{ phrase('fdjs_ppm_staff_bar') }}<xf:if is="$xf.fdjsPpmPending.total"> <span class="badge badge--highlighted">{$xf.fdjsPpmPending.total|number}</span></xf:if></a>
+										</xf:if>
+										$0]]></replace>
+  </modification>
+</template_modifications>

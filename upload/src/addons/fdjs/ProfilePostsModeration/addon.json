@@ -1,0 +1,23 @@
+{
+    "legacy_addon_id": "",
+    "title": "Profile Posts Moderation",
+    "description": "Audits deleted and edited profile posts and comments for moderators, and limits how many times each one can be edited.",
+    "version_id": 2000070,
+    "version_string": "2.0.0",
+    "dev": "FehmiDogru.js",
+    "dev_url": "https://www.technopat.net/sosyal/uye/fehmidogru-js.766769/",
+    "faq_url": "",
+    "support_url": "",
+    "extra_urls": [],
+    "require": {
+        "XF": [
+            2030000,
+            "XenForo 2.3.0+"
+        ],
+        "php": [
+            "7.2.0",
+            "PHP 7.2.0+"
+        ]
+    },
+    "icon": "fa-user-shield"
+}

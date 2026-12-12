@@ -1,0 +1,691 @@
+<?xml version="1.0" encoding="utf-8"?>
+<templates>
+  <template type="public" title="fdjs_ppm.less" version_id="2000070" version_string="2.0.0"><![CDATA[.fdjsPpm-head
+{
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 6px;
+	margin-bottom: 4px;
+}
+
+.fdjsPpm-id
+{
+	margin-left: auto;
+	font-size: @xf-fontSizeSmaller;
+	color: @xf-textColorMuted;
+}
+
+.fdjsPpm-meta
+{
+	font-size: @xf-fontSizeSmaller;
+	color: @xf-textColorMuted;
+}
+
+.fdjsPpm-label
+{
+	margin: 8px 0 3px;
+	font-size: @xf-fontSizeSmaller;
+	font-weight: @xf-fontWeightHeavy;
+	color: @xf-textColorDimmed;
+}
+
+.fdjsPpm-text
+{
+	white-space: pre-wrap;
+	word-wrap: break-word;
+	overflow-wrap: anywhere;
+	max-height: 320px;
+	overflow: auto;
+	padding: 8px 10px;
+	background: @xf-contentAltBg;
+	border: 1px solid @xf-borderColorLight;
+	border-radius: @xf-borderRadiusMedium;
+}
+
+.fdjsPpm-compare
+{
+	display: grid;
+	grid-template-columns: 1fr 1fr;
+	gap: 10px;
+
+	@media (max-width: @xf-responsiveMedium)
+	{
+		grid-template-columns: 1fr;
+	}
+}
+
+.fdjsPpm-state
+{
+	margin-top: 6px;
+}
+
+.fdjsPpm-actions
+{
+	display: flex;
+	flex-wrap: wrap;
+	gap: 6px;
+	margin-top: 8px;
+}
+
+.fdjsPpm-pager
+{
+	display: flex;
+	gap: 6px;
+	justify-content: flex-end;
+}
+
+.fdjsPpm-typeTabs
+{
+	margin-bottom: @xf-paddingLarge;
+}
+
+.fdjsPpm-item--suspicious
+{
+	border-left: 3px solid @xf-errorColor;
+}
+
+.fdjsPpm-flag .fa--xf
+{
+	margin-right: 2px;
+}
+
+.fdjsPpm-diff-d
+{
+	background: rgba(220, 53, 69, 0.28);
+	text-decoration: line-through;
+	border-radius: 2px;
+}
+
+.fdjsPpm-diff-i
+{
+	background: rgba(40, 167, 69, 0.30);
+	border-radius: 2px;
+}
+
+.fdjsPpm-legend
+{
+	font-weight: normal;
+	margin-left: 6px;
+
+	> span
+	{
+		padding: 0 4px;
+	}
+}
+
+.fdjsPpm-editView .fdjsPpm-viewSide
+{
+	display: none;
+}
+
+.fdjsPpm-editView.is-active
+{
+	.fdjsPpm-viewDiff { display: none; }
+	.fdjsPpm-viewSide { display: grid; }
+}
+
+.fdjsPpm-viewToggle
+{
+	display: inline-block;
+	margin-top: 4px;
+	font-size: @xf-fontSizeSmaller;
+	cursor: pointer;
+}
+
+.fdjsPpm-actionList
+{
+	list-style: none;
+	margin: 0;
+	padding: 0;
+}
+
+.fdjsPpm-actionItem
+{
+	padding: 5px 8px;
+	margin-bottom: 4px;
+	border-left: 3px solid @xf-borderColor;
+	background: @xf-contentAltBg;
+	border-radius: 0 @xf-borderRadiusSmall @xf-borderRadiusSmall 0;
+
+	&.fdjsPpm-actionItem--approve { border-left-color: #3fa34d; }
+	&.fdjsPpm-actionItem--warn { border-left-color: @xf-errorColor; }
+	&.fdjsPpm-actionItem--restore { border-left-color: #3a9ad9; }
+}
+
+.fdjsPpm-noteText
+{
+	white-space: pre-wrap;
+	overflow-wrap: anywhere;
+	margin-top: 2px;
+}
+
+.fdjsPpm-filterGrid
+{
+	display: grid;
+	grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+	gap: 8px 10px;
+	padding: 10px 10px 0;
+
+	.formRow,
+	.formRow > dd
+	{
+		margin: 0;
+		padding: 0;
+		border: none;
+	}
+
+	.formRow:before,
+	.formRow:after
+	{
+		display: none;
+	}
+
+	.fdjsPpm-dateRow
+	{
+		grid-column: span 2;
+
+		@media (max-width: @xf-responsiveMedium)
+		{
+			grid-column: auto;
+		}
+
+		.inputGroup .input
+		{
+			min-width: 0;
+		}
+	}
+}
+
+.fdjsPpm-filterButtons
+{
+	display: flex;
+	gap: 6px;
+	padding: 6px 10px 10px;
+}
+
+.fdjsPpm-reason
+{
+	margin-top: 4px;
+	font-size: @xf-fontSizeSmall;
+
+	.fdjsPpm-reasonLabel
+	{
+		font-weight: @xf-fontWeightHeavy;
+		color: @xf-textColorDimmed;
+	}
+}]]></template>
+  <template type="public" title="fdjs_ppm_actions" version_id="2000070" version_string="2.0.0"><![CDATA[<xf:css src="fdjs_ppm.less" />
+
+<xf:title>{{ phrase('fdjs_ppm_moderator_actions') }}</xf:title>
+
+<xf:breadcrumb href="{{ link('pp-moderation') }}">{{ phrase('fdjs_ppm_title') }}</xf:breadcrumb>
+
+<xf:macro id="fdjs_ppm_macros::type_tabs" arg-active="actions" arg-pendingDelete="{$pendingDelete}" arg-pendingEdit="{$pendingEdit}" />
+
+<xf:form action="{{ link('pp-moderation/filter') }}" class="block fdjsPpm-filterBlock">
+	<div class="block-container">
+		<h3 class="block-minorHeader">
+			<span class="collapseTrigger collapseTrigger--block {{ $filterActive ? 'is-active' : '' }}" data-xf-click="toggle" data-target="< :up :next">{{ phrase('fdjs_ppm_filters') }}<xf:if is="$filterActive"> <span class="badge badge--highlighted">{{ phrase('fdjs_ppm_active') }}</span></xf:if></span>
+		</h3>
+		<div class="block-body block-body--collapsible {{ $filterActive ? 'is-active' : '' }}">
+			<div class="fdjsPpm-filterGrid">
+				<xf:textboxrow name="moderator" value="{$input.moderator}" ac="single" rowtype="fullWidth noLabel" placeholder="{{ phrase('fdjs_ppm_filter_moderator') }}" />
+				<xf:selectrow name="type" value="{$input.type}" rowtype="fullWidth noLabel">
+					<xf:option value="">{{ phrase('fdjs_ppm_filter_any_action') }}</xf:option>
+					<xf:option value="approve">{{ phrase('fdjs_ppm_action_approve') }}</xf:option>
+					<xf:option value="warn">{{ phrase('fdjs_ppm_action_warn') }}</xf:option>
+					<xf:option value="restore">{{ phrase('fdjs_ppm_action_restore') }}</xf:option>
+					<xf:option value="note">{{ phrase('fdjs_ppm_action_note') }}</xf:option>
+				</xf:selectrow>
+			</div>
+			<div class="formSubmitRow-controls fdjsPpm-filterButtons">
+				<button type="submit" class="button button--primary"><span class="button-text">{{ phrase('fdjs_ppm_apply_filters') }}</span></button>
+				<xf:if is="$filterActive">
+					<a href="{{ link('pp-moderation/actions') }}" class="button button--link"><span class="button-text">{{ phrase('fdjs_ppm_clear_filters') }}</span></a>
+				</xf:if>
+			</div>
+		</div>
+	</div>
+	<xf:hiddenval name="target">actions</xf:hiddenval>
+</xf:form>
+
+<xf:if is="$errors">
+	<div class="blockMessage blockMessage--error blockMessage--iconic">
+		<xf:foreach loop="$errors" value="$filterError"><div>{$filterError}</div></xf:foreach>
+	</div>
+</xf:if>
+
+<div class="block">
+	<div class="block-container">
+		<xf:if is="$actions is not empty">
+			<div class="block-body">
+				<xf:foreach loop="$actions" value="$act">
+					<div class="block-row block-row--separated fdjsPpm-actionRow">
+						<div class="fdjsPpm-head">
+							<xf:if is="$act.action == 'approve'">
+								<span class="label label--green">{$act.getActionLabel()}</span>
+							<xf:elseif is="$act.action == 'warn'" />
+								<span class="label label--red">{$act.getActionLabel()}</span>
+							<xf:elseif is="$act.action == 'restore'" />
+								<span class="label label--skyBlue">{$act.getActionLabel()}</span>
+							<xf:else />
+								<span class="label label--silver">{$act.getActionLabel()}</span>
+							</xf:if>
+							<span><xf:username user="{$act.User}" defaultname="{$act.username}" rich="true" /></span>
+							<span class="fdjsPpm-meta"><xf:date time="{$act.action_date}" /></span>
+							<span class="fdjsPpm-id">
+								<xf:if is="$act.Log">
+									<a href="{{ link('pp-moderation/history', $act.Log) }}">#{$act.log_id}</a>
+								<xf:else />
+									#{$act.log_id}
+								</xf:if>
+							</span>
+						</div>
+						<xf:if is="$act.Log">
+							<div class="fdjsPpm-meta">
+								<xf:if is="$act.Log.isComment()">{{ phrase('fdjs_ppm_comment') }}<xf:else />{{ phrase('fdjs_ppm_profile_post') }}</xf:if>
+								&middot; {{ $act.Log.action == 'delete' ? phrase('fdjs_ppm_action_delete') : phrase('fdjs_ppm_action_edit') }}
+								&middot; {{ phrase('fdjs_ppm_author') }}: <xf:username user="{$act.Log.User}" defaultname="{$act.Log.content_username}" />
+							</div>
+						<xf:else />
+							<div class="fdjsPpm-meta">{{ phrase('fdjs_ppm_log_pruned') }}</div>
+						</xf:if>
+						<xf:if is="$act.note">
+							<div class="fdjsPpm-noteText">{$act.note}</div>
+						</xf:if>
+					</div>
+				</xf:foreach>
+			</div>
+		<xf:else />
+			<div class="block-body block-row">{{ phrase('fdjs_ppm_no_actions') }}</div>
+		</xf:if>
+	</div>
+
+	<xf:if is="$newerParams OR $olderParams">
+		<div class="block-outer block-outer--after fdjsPpm-pager">
+			<xf:if is="$newerParams">
+				<a href="{{ link('pp-moderation/actions', null, $baseParams) }}" class="button button--small button--link"><span class="button-text">{{ phrase('fdjs_ppm_newest') }}</span></a>
+				<a href="{{ link('pp-moderation/actions', null, $newerParams) }}" class="button button--small"><span class="button-text">&larr; {{ phrase('fdjs_ppm_newer') }}</span></a>
+			</xf:if>
+			<xf:if is="$olderParams">
+				<a href="{{ link('pp-moderation/actions', null, $olderParams) }}" class="button button--small"><span class="button-text">{{ phrase('fdjs_ppm_older') }} &rarr;</span></a>
+			</xf:if>
+		</div>
+	</xf:if>
+</div>]]></template>
+  <template type="public" title="fdjs_ppm_history" version_id="2000070" version_string="2.0.0"><![CDATA[<xf:css src="fdjs_ppm.less" />
+
+<xf:title>{{ phrase('fdjs_ppm_edit_history') }}</xf:title>
+
+<xf:breadcrumb href="{{ link('pp-moderation') }}">{{ phrase('fdjs_ppm_title') }}</xf:breadcrumb>
+<xf:breadcrumb href="{{ link($listRoute) }}">{{ $log.action == 'delete' ? phrase('fdjs_ppm_deleted_profile_posts') : phrase('fdjs_ppm_edited_profile_posts') }}</xf:breadcrumb>
+
+<div class="block">
+	<div class="block-container">
+		<h2 class="block-header">
+			<xf:if is="$log.isComment()">
+				<span class="label label--orange">{{ phrase('fdjs_ppm_comment') }}</span>
+			<xf:else />
+				<span class="label label--accent">{{ phrase('fdjs_ppm_profile_post') }}</span>
+			</xf:if>
+			{{ phrase('fdjs_ppm_author') }}: <xf:username user="{$log.User}" defaultname="{$log.content_username}" />
+			&middot; <span class="u-muted">{{ phrase('fdjs_ppm_content_date') }}: <xf:date time="{$log.content_date}" /></span>
+		</h2>
+		<div class="block-body">
+			<xf:foreach loop="$entries" value="$entry">
+				<div class="block-row block-row--separated fdjsPpm-item {{ $entry.is_suspicious ? 'fdjsPpm-item--suspicious' : '' }}">
+					<div class="fdjsPpm-head">
+						<xf:if is="$entry.action == 'delete'">
+							<span class="label label--red">{{ phrase('fdjs_ppm_action_delete') }}</span>
+						</xf:if>
+						<xf:macro id="fdjs_ppm_macros::labels" arg-log="{$entry}" />
+						<span class="fdjsPpm-meta">
+							<xf:username user="{$entry.Actor}" defaultname="{$entry.actor_username}" /> &middot; <xf:date time="{$entry.log_date}" />
+						</span>
+						<span class="fdjsPpm-id">#{$entry.log_id}</span>
+					</div>
+
+					<xf:macro id="fdjs_ppm_macros::content_view" arg-log="{$entry}" />
+
+					<xf:if is="$entry.getActions() is not empty">
+						<div class="fdjsPpm-label">{{ phrase('fdjs_ppm_moderation_timeline') }}</div>
+						<xf:macro id="fdjs_ppm_macros::action_list" arg-actions="{$entry.getActions()}" />
+					</xf:if>
+
+					<div class="fdjsPpm-actions">
+						<a href="{{ link('pp-moderation/note', $entry) }}" class="button button--small" data-xf-click="overlay"><span class="button-text">{{ phrase('fdjs_ppm_add_note') }}</span></a>
+					</div>
+				</div>
+			</xf:foreach>
+
+			<div class="block-row block-row--separated fdjsPpm-item">
+				<div class="fdjsPpm-label">{{ phrase('fdjs_ppm_current_text') }}</div>
+				<xf:if is="$current">
+					<div class="fdjsPpm-text">{$current.message}</div>
+					<div class="fdjsPpm-meta fdjsPpm-state">
+						<xf:if is="$current.message_state == 'deleted'">
+							{{ phrase('fdjs_ppm_content_state_deleted') }}
+						<xf:elseif is="$current.message_state == 'moderated'" />
+							{{ phrase('fdjs_ppm_content_state_moderated') }}
+						<xf:else />
+							{{ phrase('fdjs_ppm_content_state_visible') }}
+						</xf:if>
+						&middot; <a href="{{ $log.getContentLink() }}" target="_blank">{{ phrase('fdjs_ppm_view_content') }}</a>
+					</div>
+				<xf:else />
+					<div class="fdjsPpm-meta">{{ phrase('fdjs_ppm_content_state_missing') }}</div>
+				</xf:if>
+			</div>
+		</div>
+	</div>
+</div>]]></template>
+  <template type="public" title="fdjs_ppm_list" version_id="2000070" version_string="2.0.0"><![CDATA[<xf:css src="fdjs_ppm.less" />
+
+<xf:if is="$action == 'delete'">
+	<xf:title>{{ phrase('fdjs_ppm_deleted_profile_posts') }}</xf:title>
+<xf:else />
+	<xf:title>{{ phrase('fdjs_ppm_edited_profile_posts') }}</xf:title>
+</xf:if>
+
+<xf:breadcrumb href="{{ link('pp-moderation') }}">{{ phrase('fdjs_ppm_title') }}</xf:breadcrumb>
+
+<xf:macro id="fdjs_ppm_macros::type_tabs" arg-active="{$action}" arg-pendingDelete="{$pendingDelete}" arg-pendingEdit="{$pendingEdit}" />
+
+<xf:form action="{{ link('pp-moderation/filter') }}" class="block fdjsPpm-filterBlock">
+	<div class="block-container">
+		<h3 class="block-minorHeader">
+			<span class="collapseTrigger collapseTrigger--block {{ $filter.active ? 'is-active' : '' }}" data-xf-click="toggle" data-target="< :up :next">{{ phrase('fdjs_ppm_filters') }}<xf:if is="$filter.active"> <span class="badge badge--highlighted">{{ phrase('fdjs_ppm_active') }}</span></xf:if></span>
+		</h3>
+		<div class="block-body block-body--collapsible {{ $filter.active ? 'is-active' : '' }}">
+			<div class="fdjsPpm-filterGrid">
+				<xf:textboxrow name="username" value="{$filter.input.username}" ac="single" rowtype="fullWidth noLabel" placeholder="{{ phrase('fdjs_ppm_filter_author') }}" />
+				<xf:textboxrow name="profile_username" value="{$filter.input.profile_username}" ac="single" rowtype="fullWidth noLabel" placeholder="{{ phrase('fdjs_ppm_filter_profile') }}" />
+				<xf:if is="$state == 'reviewed'">
+					<xf:textboxrow name="reviewer_username" value="{$filter.input.reviewer_username}" ac="single" rowtype="fullWidth noLabel" placeholder="{{ phrase('fdjs_ppm_filter_reviewer') }}" />
+					<xf:selectrow name="status" value="{$filter.input.status}" rowtype="fullWidth noLabel">
+						<xf:option value="">{{ phrase('fdjs_ppm_filter_any_status') }}</xf:option>
+						<xf:option value="approved">{{ phrase('fdjs_ppm_status_approved') }}</xf:option>
+						<xf:option value="warned">{{ phrase('fdjs_ppm_status_warned') }}</xf:option>
+						<xf:option value="restored">{{ phrase('fdjs_ppm_status_restored') }}</xf:option>
+					</xf:selectrow>
+				</xf:if>
+				<xf:selectrow name="type" value="{$filter.input.type}" rowtype="fullWidth noLabel">
+					<xf:option value="">{{ phrase('fdjs_ppm_filter_any_type') }}</xf:option>
+					<xf:option value="post">{{ phrase('fdjs_ppm_profile_post') }}</xf:option>
+					<xf:option value="comment">{{ phrase('fdjs_ppm_comment') }}</xf:option>
+				</xf:selectrow>
+				<xf:formrow rowtype="fullWidth noLabel" rowclass="fdjsPpm-dateRow">
+					<div class="inputGroup">
+						<xf:dateinput name="from" value="{$filter.input.from}" placeholder="{{ phrase('fdjs_ppm_filter_from') }}" />
+						<span class="inputGroup-text">&ndash;</span>
+						<xf:dateinput name="to" value="{$filter.input.to}" placeholder="{{ phrase('fdjs_ppm_filter_to') }}" />
+					</div>
+				</xf:formrow>
+				<xf:checkboxrow rowtype="fullWidth noLabel">
+					<xf:option name="suspicious" value="1" selected="{$filter.input.suspicious}">{{ phrase('fdjs_ppm_filter_suspicious_only') }}</xf:option>
+				</xf:checkboxrow>
+			</div>
+			<div class="formSubmitRow-controls fdjsPpm-filterButtons">
+				<button type="submit" class="button button--primary"><span class="button-text">{{ phrase('fdjs_ppm_apply_filters') }}</span></button>
+				<xf:if is="$filter.active">
+					<a href="{{ link($listRoute, null, $clearFilterParams) }}" class="button button--link"><span class="button-text">{{ phrase('fdjs_ppm_clear_filters') }}</span></a>
+				</xf:if>
+			</div>
+		</div>
+	</div>
+	<xf:hiddenval name="target">{$action}</xf:hiddenval>
+	<xf:hiddenval name="state">{$state}</xf:hiddenval>
+</xf:form>
+
+<xf:if is="$filter.errors">
+	<div class="blockMessage blockMessage--error blockMessage--iconic">
+		<xf:foreach loop="$filter.errors" value="$filterError"><div>{$filterError}</div></xf:foreach>
+	</div>
+</xf:if>
+
+<xf:form action="{{ link('pp-moderation/bulk-approve') }}" class="block">
+	<div class="block-container">
+		<h2 class="block-tabHeader tabs hScroller" data-xf-init="h-scroller">
+			<span class="hScroller-scroll">
+				<a href="{{ link($listRoute, null, $pendingTabParams) }}" class="tabs-tab {{ $state == 'pending' ? 'is-active' : '' }}">{{ phrase('fdjs_ppm_pending') }} ({$pendingCount|number})</a>
+				<a href="{{ link($listRoute, null, $reviewedTabParams) }}" class="tabs-tab {{ $state == 'reviewed' ? 'is-active' : '' }}">{{ phrase('fdjs_ppm_reviewed') }}</a>
+			</span>
+		</h2>
+
+		<xf:if is="$logs is not empty">
+			<div class="block-body">
+				<xf:foreach loop="$logs" value="$log">
+					<div class="block-row block-row--separated fdjsPpm-item {{ $log.is_suspicious ? 'fdjsPpm-item--suspicious' : '' }}">
+						<div class="fdjsPpm-head">
+							<xf:if is="!$log.is_reviewed">
+								<span class="fdjsPpm-select">
+									<xf:checkbox standalone="true">
+										<xf:option name="log_ids[]" value="{$log.log_id}" />
+									</xf:checkbox>
+								</span>
+							</xf:if>
+
+							<xf:macro id="fdjs_ppm_macros::labels" arg-log="{$log}" />
+
+							<span class="fdjsPpm-id">#{$log.log_id}</span>
+						</div>
+
+						<ul class="listInline listInline--bullet fdjsPpm-meta">
+							<li>{{ phrase('fdjs_ppm_author') }}: <xf:username user="{$log.User}" defaultname="{$log.content_username}" /></li>
+							<li>{{ phrase('fdjs_ppm_profile') }}:
+								<xf:if is="$log.ProfileUser">
+									<xf:username user="{$log.ProfileUser}" />
+								<xf:else />
+									#{$log.profile_user_id}
+								</xf:if>
+							</li>
+							<xf:if is="$log.actor_user_id != $log.content_user_id">
+								<li>{{ phrase('fdjs_ppm_actor') }}: <xf:username user="{$log.Actor}" defaultname="{$log.actor_username}" /></li>
+							</xf:if>
+							<li>{{ phrase('fdjs_ppm_content_date') }}: <xf:date time="{$log.content_date}" /></li>
+							<li>{{ phrase('fdjs_ppm_action_date') }}: <xf:date time="{$log.log_date}" /></li>
+							<xf:if is="$log.ip_string AND $xf.visitor.canViewIps()">
+								<li>IP: {$log.ip_string}</li>
+							</xf:if>
+						</ul>
+
+						<xf:macro id="fdjs_ppm_macros::content_view" arg-log="{$log}" />
+
+						<div class="fdjsPpm-meta fdjsPpm-state">
+							<xf:if is="$log.getContentState() == 'visible'">
+								{{ phrase('fdjs_ppm_content_state_visible') }}
+							<xf:elseif is="$log.getContentState() == 'deleted'" />
+								{{ phrase('fdjs_ppm_content_state_deleted') }}
+							<xf:elseif is="$log.getContentState() == 'moderated'" />
+								{{ phrase('fdjs_ppm_content_state_moderated') }}
+							<xf:else />
+								{{ phrase('fdjs_ppm_content_state_missing') }}
+							</xf:if>
+							<xf:if is="$log.is_reviewed">
+								&middot; {{ phrase('fdjs_ppm_reviewer') }}: <xf:username user="{$log.Reviewer}" defaultname="{{ phrase('fdjs_ppm_unknown') }}" />, <xf:date time="{$log.review_date}" />
+							</xf:if>
+						</div>
+
+						<xf:if is="$log.getActions() is not empty">
+							<div class="fdjsPpm-label">{{ phrase('fdjs_ppm_notes') }}</div>
+							<xf:macro id="fdjs_ppm_macros::action_list" arg-actions="{$log.getActions()}" />
+						</xf:if>
+
+						<div class="fdjsPpm-actions">
+							<xf:if is="!$log.is_reviewed">
+								<button type="submit" class="button button--small button--primary" formaction="{{ link('pp-moderation/approve', $log) }}"><span class="button-text">{{ phrase('fdjs_ppm_approve') }}</span></button>
+							</xf:if>
+							<xf:if is="$log.status != 'warned'">
+								<a href="{{ link('pp-moderation/warn', $log) }}" class="button button--small"><span class="button-text">{{ phrase('fdjs_ppm_warn') }}</span></a>
+							</xf:if>
+							<xf:if is="$log.status != 'restored'">
+								<a href="{{ link('pp-moderation/restore', $log) }}" class="button button--small" data-xf-click="overlay"><span class="button-text">{{ phrase('fdjs_ppm_restore') }}</span></a>
+							</xf:if>
+							<a href="{{ link('pp-moderation/note', $log) }}" class="button button--small" data-xf-click="overlay"><span class="button-text">{{ phrase('fdjs_ppm_add_note') }}</span></a>
+							<a href="{{ link('pp-moderation/history', $log) }}" class="button button--small"><span class="button-text">{{ phrase('fdjs_ppm_edit_history') }}</span></a>
+							<xf:if is="$log.getContentState() != 'missing'">
+								<a href="{{ $log.getContentLink() }}" class="button button--small button--link" target="_blank"><span class="button-text">{{ phrase('fdjs_ppm_view_content') }}</span></a>
+							</xf:if>
+						</div>
+					</div>
+				</xf:foreach>
+			</div>
+
+			<xf:if is="$state == 'pending'">
+				<div class="block-footer block-footer--split">
+					<span class="block-footer-select">
+						<xf:checkbox standalone="true">
+							<xf:option check-all="< .block-container" label="{{ phrase('fdjs_ppm_select_all') }}" />
+						</xf:checkbox>
+					</span>
+					<span class="block-footer-controls">
+						<button type="submit" class="button button--primary"><span class="button-text">{{ phrase('fdjs_ppm_approve_selected') }}</span></button>
+					</span>
+				</div>
+			</xf:if>
+		<xf:else />
+			<div class="block-body block-row">{{ phrase('fdjs_ppm_no_entries') }}</div>
+		</xf:if>
+	</div>
+
+	<xf:if is="$newerParams OR $olderParams">
+		<div class="block-outer block-outer--after fdjsPpm-pager">
+			<xf:if is="$newerParams">
+				<a href="{{ link($listRoute, null, $baseParams) }}" class="button button--small button--link"><span class="button-text">{{ phrase('fdjs_ppm_newest') }}</span></a>
+				<a href="{{ link($listRoute, null, $newerParams) }}" class="button button--small"><span class="button-text">&larr; {{ phrase('fdjs_ppm_newer') }}</span></a>
+			</xf:if>
+			<xf:if is="$olderParams">
+				<a href="{{ link($listRoute, null, $olderParams) }}" class="button button--small"><span class="button-text">{{ phrase('fdjs_ppm_older') }} &rarr;</span></a>
+			</xf:if>
+		</div>
+	</xf:if>
+
+	<xf:redirect />
+</xf:form>]]></template>
+  <template type="public" title="fdjs_ppm_macros" version_id="2000070" version_string="2.0.0"><![CDATA[<xf:macro id="type_tabs" arg-active="!" arg-pendingDelete="0" arg-pendingEdit="0">
+	<div class="tabs tabs--standalone fdjsPpm-typeTabs">
+		<div class="hScroller" data-xf-init="h-scroller">
+			<span class="hScroller-scroll">
+				<a href="{{ link('pp-moderation/deleted') }}" class="tabs-tab {{ $active == 'delete' ? 'is-active' : '' }}">
+					{{ phrase('fdjs_ppm_deleted_profile_posts') }}<xf:if is="$pendingDelete"> <span class="badge badge--highlighted">{$pendingDelete|number}</span></xf:if>
+				</a>
+				<a href="{{ link('pp-moderation/edited') }}" class="tabs-tab {{ $active == 'edit' ? 'is-active' : '' }}">
+					{{ phrase('fdjs_ppm_edited_profile_posts') }}<xf:if is="$pendingEdit"> <span class="badge badge--highlighted">{$pendingEdit|number}</span></xf:if>
+				</a>
+				<xf:if is="$xf.visitor.hasPermission('profilePost', 'fdjsPpmViewActions')">
+					<a href="{{ link('pp-moderation/actions') }}" class="tabs-tab {{ $active == 'actions' ? 'is-active' : '' }}">
+						{{ phrase('fdjs_ppm_moderator_actions') }}
+					</a>
+				</xf:if>
+			</span>
+		</div>
+	</div>
+</xf:macro>
+
+<xf:macro id="labels" arg-log="!">
+	<xf:if is="$log.isComment()">
+		<span class="label label--orange">{{ phrase('fdjs_ppm_comment') }}</span>
+	<xf:else />
+		<span class="label label--accent">{{ phrase('fdjs_ppm_profile_post') }}</span>
+	</xf:if>
+
+	<xf:if is="$log.action == 'edit'">
+		<span class="label label--silver">{{ phrase('fdjs_ppm_edit_number_x', {'number': $log.edit_number}) }}</span>
+	</xf:if>
+
+	<xf:if is="$log.status == 'approved'">
+		<span class="label label--green">{{ phrase('fdjs_ppm_status_approved') }}</span>
+	<xf:elseif is="$log.status == 'warned'" />
+		<span class="label label--red">{{ phrase('fdjs_ppm_status_warned') }}</span>
+	<xf:elseif is="$log.status == 'restored'" />
+		<span class="label label--skyBlue">{{ phrase('fdjs_ppm_status_restored') }}</span>
+	<xf:else />
+		<span class="label label--yellow">{{ phrase('fdjs_ppm_status_pending') }}</span>
+	</xf:if>
+
+	<xf:foreach loop="$log.getFlagLabels()" value="$flagLabel">
+		<span class="label label--red fdjsPpm-flag"><xf:fa icon="fa-exclamation-triangle" /> {$flagLabel}</span>
+	</xf:foreach>
+</xf:macro>
+
+<xf:macro id="content_view" arg-log="!">
+	<xf:if is="$log.action == 'edit'">
+		<div class="fdjsPpm-editWrap">
+			<div class="fdjsPpm-editView">
+				<div class="fdjsPpm-viewDiff">
+					<div class="fdjsPpm-label">{{ phrase('fdjs_ppm_changes') }} <span class="fdjsPpm-legend"><span class="fdjsPpm-diff-d">{{ phrase('fdjs_ppm_removed') }}</span> <span class="fdjsPpm-diff-i">{{ phrase('fdjs_ppm_added') }}</span></span></div>
+					<div class="fdjsPpm-text fdjsPpm-diff"><xf:foreach loop="$log.getDiff()" value="$part"><span class="fdjsPpm-diff-{$part.type}">{$part.text}</span></xf:foreach></div>
+				</div>
+				<div class="fdjsPpm-viewSide fdjsPpm-compare">
+					<div>
+						<div class="fdjsPpm-label">{{ phrase('fdjs_ppm_old_text') }}</div>
+						<div class="fdjsPpm-text">{$log.old_message}</div>
+					</div>
+					<div>
+						<div class="fdjsPpm-label">{{ phrase('fdjs_ppm_new_text') }}</div>
+						<div class="fdjsPpm-text">{$log.new_message}</div>
+					</div>
+				</div>
+			</div>
+			<a class="fdjsPpm-viewToggle" role="button" tabindex="0" data-xf-click="toggle" data-target="< .fdjsPpm-editWrap | .fdjsPpm-editView">{{ phrase('fdjs_ppm_toggle_view') }}</a>
+		</div>
+	<xf:else />
+		<div class="fdjsPpm-label">{{ phrase('fdjs_ppm_deleted_text') }}</div>
+		<div class="fdjsPpm-text">{$log.old_message}</div>
+		<xf:if is="$log.delete_reason">
+			<div class="fdjsPpm-reason"><span class="fdjsPpm-reasonLabel">{{ phrase('fdjs_ppm_delete_reason') }}:</span> {$log.delete_reason}</div>
+		</xf:if>
+	</xf:if>
+</xf:macro>
+
+<xf:macro id="action_list" arg-actions="!">
+	<xf:if is="$actions is not empty">
+		<ul class="fdjsPpm-actionList">
+			<xf:foreach loop="$actions" value="$act">
+				<li class="fdjsPpm-actionItem fdjsPpm-actionItem--{$act.action}">
+					<span class="fdjsPpm-meta">
+						<xf:if is="$act.action != 'note'"><strong>{$act.getActionLabel()}</strong> &middot; </xf:if>
+						<xf:username user="{$act.User}" defaultname="{$act.username}" /> &middot; <xf:date time="{$act.action_date}" />
+					</span>
+					<xf:if is="$act.note">
+						<div class="fdjsPpm-noteText">{$act.note}</div>
+					</xf:if>
+				</li>
+			</xf:foreach>
+		</ul>
+	</xf:if>
+</xf:macro>]]></template>
+  <template type="public" title="fdjs_ppm_note" version_id="2000070" version_string="2.0.0"><![CDATA[<xf:title>{{ phrase('fdjs_ppm_add_note') }}</xf:title>
+
+<xf:form action="{{ link('pp-moderation/note', $log) }}" ajax="true" class="block">
+	<div class="block-container">
+		<div class="block-body">
+			<xf:textarearow name="note" rows="3" autosize="true" maxlength="{$maxLength}"
+				label="{{ phrase('fdjs_ppm_note') }}"
+				explain="{{ phrase('fdjs_ppm_note_explain') }}" />
+		</div>
+		<xf:submitrow icon="save" submit="{{ phrase('fdjs_ppm_save_note') }}" />
+	</div>
+	<xf:redirect />
+</xf:form>]]></template>
+  <template type="public" title="fdjs_ppm_restore_confirm" version_id="2000070" version_string="2.0.0"><![CDATA[<xf:title>{{ phrase('fdjs_ppm_restore') }}</xf:title>
+
+<xf:form action="{{ link('pp-moderation/restore', $log) }}" ajax="true" class="block">
+	<div class="block-container">
+		<div class="block-body">
+			<xf:inforow rowtype="confirm">
+				<xf:if is="$log.action == 'delete'">
+					{{ phrase('fdjs_ppm_restore_confirm_delete') }}
+				<xf:else />
+					{{ phrase('fdjs_ppm_restore_confirm_edit') }}
+				</xf:if>
+			</xf:inforow>
+			<xf:textarearow name="note" rows="2" autosize="true" maxlength="2000"
+				label="{{ phrase('fdjs_ppm_note_optional') }}" />
+		</div>
+		<xf:submitrow icon="confirm" submit="{{ phrase('fdjs_ppm_restore') }}" />
+	</div>
+	<xf:redirect />
+</xf:form>]]></template>
+</templates>

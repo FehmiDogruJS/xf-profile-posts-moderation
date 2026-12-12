@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="utf-8"?>
+<phrases>
+  <phrase title="cron_entry.fdjsPpmPrune" version_id="2000070" version_string="2.0.0"><![CDATA[Prune profile post audit log]]></phrase>
+  <phrase title="fdjs_ppm_action_approve" version_id="2000070" version_string="2.0.0"><![CDATA[Approved]]></phrase>
+  <phrase title="fdjs_ppm_action_date" version_id="2000070" version_string="2.0.0"><![CDATA[Action]]></phrase>
+  <phrase title="fdjs_ppm_action_delete" version_id="2000070" version_string="2.0.0"><![CDATA[Deletion]]></phrase>
+  <phrase title="fdjs_ppm_action_edit" version_id="2000070" version_string="2.0.0"><![CDATA[Edit]]></phrase>
+  <phrase title="fdjs_ppm_action_note" version_id="2000070" version_string="2.0.0"><![CDATA[Note]]></phrase>
+  <phrase title="fdjs_ppm_action_restore" version_id="2000070" version_string="2.0.0"><![CDATA[Restored]]></phrase>
+  <phrase title="fdjs_ppm_action_warn" version_id="2000070" version_string="2.0.0"><![CDATA[Warned]]></phrase>
+  <phrase title="fdjs_ppm_active" version_id="2000070" version_string="2.0.0"><![CDATA[active]]></phrase>
+  <phrase title="fdjs_ppm_actor" version_id="2000070" version_string="2.0.0"><![CDATA[Performed by]]></phrase>
+  <phrase title="fdjs_ppm_add_note" version_id="2000070" version_string="2.0.0"><![CDATA[Add note]]></phrase>
+  <phrase title="fdjs_ppm_added" version_id="2000070" version_string="2.0.0"><![CDATA[added]]></phrase>
+  <phrase title="fdjs_ppm_apply_filters" version_id="2000070" version_string="2.0.0"><![CDATA[Filter]]></phrase>
+  <phrase title="fdjs_ppm_approve" version_id="2000070" version_string="2.0.0"><![CDATA[Approve]]></phrase>
+  <phrase title="fdjs_ppm_approve_selected" version_id="2000070" version_string="2.0.0"><![CDATA[Approve selected]]></phrase>
+  <phrase title="fdjs_ppm_author" version_id="2000070" version_string="2.0.0"><![CDATA[Author]]></phrase>
+  <phrase title="fdjs_ppm_cannot_warn_user" version_id="2000070" version_string="2.0.0"><![CDATA[This user cannot be warned. The account may have been deleted or you may not have permission to issue warnings.]]></phrase>
+  <phrase title="fdjs_ppm_changes" version_id="2000070" version_string="2.0.0"><![CDATA[Changes]]></phrase>
+  <phrase title="fdjs_ppm_clear_filters" version_id="2000070" version_string="2.0.0"><![CDATA[Clear filters]]></phrase>
+  <phrase title="fdjs_ppm_comment" version_id="2000070" version_string="2.0.0"><![CDATA[Comment]]></phrase>
+  <phrase title="fdjs_ppm_content_date" version_id="2000070" version_string="2.0.0"><![CDATA[Posted]]></phrase>
+  <phrase title="fdjs_ppm_content_state_deleted" version_id="2000070" version_string="2.0.0"><![CDATA[The content is currently deleted.]]></phrase>
+  <phrase title="fdjs_ppm_content_state_missing" version_id="2000070" version_string="2.0.0"><![CDATA[The content has been removed from the database.]]></phrase>
+  <phrase title="fdjs_ppm_content_state_moderated" version_id="2000070" version_string="2.0.0"><![CDATA[The content is currently awaiting approval.]]></phrase>
+  <phrase title="fdjs_ppm_content_state_visible" version_id="2000070" version_string="2.0.0"><![CDATA[The content is currently visible.]]></phrase>
+  <phrase title="fdjs_ppm_current_text" version_id="2000070" version_string="2.0.0"><![CDATA[Current text]]></phrase>
+  <phrase title="fdjs_ppm_delete_reason" version_id="2000070" version_string="2.0.0"><![CDATA[Deletion reason]]></phrase>
+  <phrase title="fdjs_ppm_deleted_profile_posts" version_id="2000070" version_string="2.0.0"><![CDATA[Deleted profile posts]]></phrase>
+  <phrase title="fdjs_ppm_deleted_text" version_id="2000070" version_string="2.0.0"><![CDATA[Deleted text]]></phrase>
+  <phrase title="fdjs_ppm_edit_history" version_id="2000070" version_string="2.0.0"><![CDATA[Edit history]]></phrase>
+  <phrase title="fdjs_ppm_edit_limit_reached" version_id="2000070" version_string="2.0.0"><![CDATA[You have used all of your edits for this content.]]></phrase>
+  <phrase title="fdjs_ppm_edit_not_allowed" version_id="2000070" version_string="2.0.0"><![CDATA[You do not have permission to edit your profile posts and comments.]]></phrase>
+  <phrase title="fdjs_ppm_edit_number_x" version_id="2000070" version_string="2.0.0"><![CDATA[Edit #{number}]]></phrase>
+  <phrase title="fdjs_ppm_edited_profile_posts" version_id="2000070" version_string="2.0.0"><![CDATA[Edited profile posts]]></phrase>
+  <phrase title="fdjs_ppm_filter_any_action" version_id="2000070" version_string="2.0.0"><![CDATA[All actions]]></phrase>
+  <phrase title="fdjs_ppm_filter_any_status" version_id="2000070" version_string="2.0.0"><![CDATA[All statuses]]></phrase>
+  <phrase title="fdjs_ppm_filter_any_type" version_id="2000070" version_string="2.0.0"><![CDATA[Posts and comments]]></phrase>
+  <phrase title="fdjs_ppm_filter_author" version_id="2000070" version_string="2.0.0"><![CDATA[Author]]></phrase>
+  <phrase title="fdjs_ppm_filter_from" version_id="2000070" version_string="2.0.0"><![CDATA[From date]]></phrase>
+  <phrase title="fdjs_ppm_filter_moderator" version_id="2000070" version_string="2.0.0"><![CDATA[Moderator]]></phrase>
+  <phrase title="fdjs_ppm_filter_profile" version_id="2000070" version_string="2.0.0"><![CDATA[Profile owner]]></phrase>
+  <phrase title="fdjs_ppm_filter_reviewer" version_id="2000070" version_string="2.0.0"><![CDATA[Reviewed by]]></phrase>
+  <phrase title="fdjs_ppm_filter_suspicious_only" version_id="2000070" version_string="2.0.0"><![CDATA[Suspicious content only]]></phrase>
+  <phrase title="fdjs_ppm_filter_to" version_id="2000070" version_string="2.0.0"><![CDATA[To date]]></phrase>
+  <phrase title="fdjs_ppm_filters" version_id="2000070" version_string="2.0.0"><![CDATA[Filter]]></phrase>
+  <phrase title="fdjs_ppm_flag_email" version_id="2000070" version_string="2.0.0"><![CDATA[Email]]></phrase>
+  <phrase title="fdjs_ppm_flag_link" version_id="2000070" version_string="2.0.0"><![CDATA[Link]]></phrase>
+  <phrase title="fdjs_ppm_flag_phone" version_id="2000070" version_string="2.0.0"><![CDATA[Phone]]></phrase>
+  <phrase title="fdjs_ppm_flag_social" version_id="2000070" version_string="2.0.0"><![CDATA[Social media]]></phrase>
+  <phrase title="fdjs_ppm_flag_word" version_id="2000070" version_string="2.0.0"><![CDATA[Banned word]]></phrase>
+  <phrase title="fdjs_ppm_log_pruned" version_id="2000070" version_string="2.0.0"><![CDATA[This audit entry was pruned after the retention period.]]></phrase>
+  <phrase title="fdjs_ppm_moderation_timeline" version_id="2000070" version_string="2.0.0"><![CDATA[Moderation history]]></phrase>
+  <phrase title="fdjs_ppm_moderator_actions" version_id="2000070" version_string="2.0.0"><![CDATA[Moderator actions]]></phrase>
+  <phrase title="fdjs_ppm_new_text" version_id="2000070" version_string="2.0.0"><![CDATA[New text]]></phrase>
+  <phrase title="fdjs_ppm_newer" version_id="2000070" version_string="2.0.0"><![CDATA[Newer]]></phrase>
+  <phrase title="fdjs_ppm_newest" version_id="2000070" version_string="2.0.0"><![CDATA[Newest]]></phrase>
+  <phrase title="fdjs_ppm_no_actions" version_id="2000070" version_string="2.0.0"><![CDATA[There are no moderator actions to display.]]></phrase>
+  <phrase title="fdjs_ppm_no_entries" version_id="2000070" version_string="2.0.0"><![CDATA[There are no entries in this list.]]></phrase>
+  <phrase title="fdjs_ppm_no_selection" version_id="2000070" version_string="2.0.0"><![CDATA[You did not select any entries.]]></phrase>
+  <phrase title="fdjs_ppm_note" version_id="2000070" version_string="2.0.0"><![CDATA[Note]]></phrase>
+  <phrase title="fdjs_ppm_note_empty" version_id="2000070" version_string="2.0.0"><![CDATA[Please enter a note.]]></phrase>
+  <phrase title="fdjs_ppm_note_explain" version_id="2000070" version_string="2.0.0"><![CDATA[Other moderators will see this note on the entry and in the edit history.]]></phrase>
+  <phrase title="fdjs_ppm_note_optional" version_id="2000070" version_string="2.0.0"><![CDATA[Note (optional)]]></phrase>
+  <phrase title="fdjs_ppm_note_too_long" version_id="2000070" version_string="2.0.0"><![CDATA[Notes may be at most {max} characters long.]]></phrase>
+  <phrase title="fdjs_ppm_notes" version_id="2000070" version_string="2.0.0"><![CDATA[Moderator notes]]></phrase>
+  <phrase title="fdjs_ppm_old_text" version_id="2000070" version_string="2.0.0"><![CDATA[Old text]]></phrase>
+  <phrase title="fdjs_ppm_older" version_id="2000070" version_string="2.0.0"><![CDATA[Older]]></phrase>
+  <phrase title="fdjs_ppm_pending" version_id="2000070" version_string="2.0.0"><![CDATA[Pending]]></phrase>
+  <phrase title="fdjs_ppm_profile" version_id="2000070" version_string="2.0.0"><![CDATA[Profile]]></phrase>
+  <phrase title="fdjs_ppm_profile_post" version_id="2000070" version_string="2.0.0"><![CDATA[Profile post]]></phrase>
+  <phrase title="fdjs_ppm_pruning_logs" version_id="2000070" version_string="2.0.0"><![CDATA[Pruning profile post audit log]]></phrase>
+  <phrase title="fdjs_ppm_removed" version_id="2000070" version_string="2.0.0"><![CDATA[removed]]></phrase>
+  <phrase title="fdjs_ppm_restore" version_id="2000070" version_string="2.0.0"><![CDATA[Restore]]></phrase>
+  <phrase title="fdjs_ppm_restore_confirm_delete" version_id="2000070" version_string="2.0.0"><![CDATA[This deleted content will be made visible again. Do you want to continue?]]></phrase>
+  <phrase title="fdjs_ppm_restore_confirm_edit" version_id="2000070" version_string="2.0.0"><![CDATA[The content will be reverted to the text before this edit. Do you want to continue?]]></phrase>
+  <phrase title="fdjs_ppm_restore_failed_content_missing" version_id="2000070" version_string="2.0.0"><![CDATA[The content no longer exists, so it could not be reverted.]]></phrase>
+  <phrase title="fdjs_ppm_restore_failed_parent_missing" version_id="2000070" version_string="2.0.0"><![CDATA[The profile post this comment belonged to no longer exists, so the comment could not be restored.]]></phrase>
+  <phrase title="fdjs_ppm_restore_failed_profile_missing" version_id="2000070" version_string="2.0.0"><![CDATA[The member profile this post was written on no longer exists.]]></phrase>
+  <phrase title="fdjs_ppm_reviewed" version_id="2000070" version_string="2.0.0"><![CDATA[Reviewed]]></phrase>
+  <phrase title="fdjs_ppm_reviewer" version_id="2000070" version_string="2.0.0"><![CDATA[Reviewed by]]></phrase>
+  <phrase title="fdjs_ppm_save_note" version_id="2000070" version_string="2.0.0"><![CDATA[Save note]]></phrase>
+  <phrase title="fdjs_ppm_select_all" version_id="2000070" version_string="2.0.0"><![CDATA[Select all]]></phrase>
+  <phrase title="fdjs_ppm_staff_bar" version_id="2000070" version_string="2.0.0"><![CDATA[Profile post audit]]></phrase>
+  <phrase title="fdjs_ppm_status_approved" version_id="2000070" version_string="2.0.0"><![CDATA[Approved]]></phrase>
+  <phrase title="fdjs_ppm_status_pending" version_id="2000070" version_string="2.0.0"><![CDATA[Pending]]></phrase>
+  <phrase title="fdjs_ppm_status_restored" version_id="2000070" version_string="2.0.0"><![CDATA[Restored]]></phrase>
+  <phrase title="fdjs_ppm_status_warned" version_id="2000070" version_string="2.0.0"><![CDATA[Warned]]></phrase>
+  <phrase title="fdjs_ppm_title" version_id="2000070" version_string="2.0.0"><![CDATA[Profile Post Audit]]></phrase>
+  <phrase title="fdjs_ppm_toggle_view" version_id="2000070" version_string="2.0.0"><![CDATA[Changes / side-by-side view]]></phrase>
+  <phrase title="fdjs_ppm_unknown" version_id="2000070" version_string="2.0.0"><![CDATA[Unknown]]></phrase>
+  <phrase title="fdjs_ppm_user_x_not_found" version_id="2000070" version_string="2.0.0"><![CDATA[No user named "{name}" could be found.]]></phrase>
+  <phrase title="fdjs_ppm_view_content" version_id="2000070" version_string="2.0.0"><![CDATA[View content]]></phrase>
+  <phrase title="fdjs_ppm_warn" version_id="2000070" version_string="2.0.0"><![CDATA[Warn]]></phrase>
+  <phrase title="option.fdjsPpmDetectEmail" version_id="2000070" version_string="2.0.0"><![CDATA[Suspicious: email address]]></phrase>
+  <phrase title="option.fdjsPpmDetectEnglish" version_id="2000070" version_string="2.0.0"><![CDATA[Use English patterns]]></phrase>
+  <phrase title="option.fdjsPpmDetectLink" version_id="2000070" version_string="2.0.0"><![CDATA[Suspicious: link]]></phrase>
+  <phrase title="option.fdjsPpmDetectPhone" version_id="2000070" version_string="2.0.0"><![CDATA[Suspicious: phone number]]></phrase>
+  <phrase title="option.fdjsPpmDetectSocial" version_id="2000070" version_string="2.0.0"><![CDATA[Suspicious: social media / messaging]]></phrase>
+  <phrase title="option.fdjsPpmDetectTurkish" version_id="2000070" version_string="2.0.0"><![CDATA[Use Turkish patterns]]></phrase>
+  <phrase title="option.fdjsPpmDetectWords" version_id="2000070" version_string="2.0.0"><![CDATA[Suspicious: banned words]]></phrase>
+  <phrase title="option.fdjsPpmLogIp" version_id="2000070" version_string="2.0.0"><![CDATA[Store IP addresses in the audit log]]></phrase>
+  <phrase title="option.fdjsPpmPurgeIps" version_id="2000070" version_string="2.0.0"><![CDATA[Purge IP addresses from existing entries]]></phrase>
+  <phrase title="option.fdjsPpmRetentionDays" version_id="2000070" version_string="2.0.0"><![CDATA[Audit log retention (days)]]></phrase>
+  <phrase title="option_explain.fdjsPpmDetectEmail" version_id="2000070" version_string="2.0.0"><![CDATA[Flags addresses such as "name@site.com" and obfuscated forms such as "name (at) site (dot) com", as well as provider names like gmail or hotmail.]]></phrase>
+  <phrase title="option_explain.fdjsPpmDetectEnglish" version_id="2000070" version_string="2.0.0"><![CDATA[North American and UK phone formats, digits spelled out in English ("five five five..."), "at" / "dot" in email addresses and English context for short abbreviations ("add me on ig", "my snap is ...").]]></phrase>
+  <phrase title="option_explain.fdjsPpmDetectLink" version_id="2000070" version_string="2.0.0"><![CDATA[Flags links and bare domain names such as "site.com".]]></phrase>
+  <phrase title="option_explain.fdjsPpmDetectPhone" version_id="2000070" version_string="2.0.0"><![CDATA[Flags phone numbers, including numbers split with spaces or dashes and numbers spelled out in words. International numbers starting with + or 00 are always checked; national formats depend on the language options below.]]></phrase>
+  <phrase title="option_explain.fdjsPpmDetectSocial" version_id="2000070" version_string="2.0.0"><![CDATA[Flags WhatsApp, Telegram, Instagram, Snapchat, Discord and similar names, and the @username format. Short abbreviations such as "wp", "ig" or "dc" are only flagged in a contact context ("ig: name", "add me on ig").]]></phrase>
+  <phrase title="option_explain.fdjsPpmDetectTurkish" version_id="2000070" version_string="2.0.0"><![CDATA[Turkish phone formats, digits spelled out in Turkish ("sıfır beş..."), "nokta" / "et" in email addresses and Turkish context for short abbreviations ("wp'den yaz"). "fb" (commonly Fenerbahçe) and "tw" are not flagged.]]></phrase>
+  <phrase title="option_explain.fdjsPpmDetectWords" version_id="2000070" version_string="2.0.0"><![CDATA[One word or phrase per line. Case-insensitive; a match anywhere in the text is enough.]]></phrase>
+  <phrase title="option_explain.fdjsPpmLogIp" version_id="2000070" version_string="2.0.0"><![CDATA[When disabled, new entries are stored without an IP address.]]></phrase>
+  <phrase title="option_explain.fdjsPpmPurgeIps" version_id="2000070" version_string="2.0.0"><![CDATA[When enabled, the hourly task removes IP addresses from existing entries in small batches. Combine with the option above to stop storing IP addresses entirely.]]></phrase>
+  <phrase title="option_explain.fdjsPpmRetentionDays" version_id="2000070" version_string="2.0.0"><![CDATA[Audit entries older than this are deleted automatically in small batches. 0 = never delete.]]></phrase>
+  <phrase title="option_group.fdjsPpm" version_id="2000070" version_string="2.0.0"><![CDATA[Profile Post Audit]]></phrase>
+  <phrase title="option_group_description.fdjsPpm" version_id="2000070" version_string="2.0.0"><![CDATA[Audit settings for deleted and edited profile posts.]]></phrase>
+  <phrase title="permission.profilePost_fdjsPpmEditLimit" version_id="2000070" version_string="2.0.0"><![CDATA[Profile post / comment edit allowance]]></phrase>
+  <phrase title="permission.profilePost_fdjsPpmModerate" version_id="2000070" version_string="2.0.0"><![CDATA[Use the profile post audit page]]></phrase>
+  <phrase title="permission.profilePost_fdjsPpmViewActions" version_id="2000070" version_string="2.0.0"><![CDATA[View moderator action history in the profile post audit]]></phrase>
+</phrases>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<class_extensions>
+  <extension from_class="XF\Entity\ProfilePost" to_class="fdjs\ProfilePostsModeration\XF\Entity\ProfilePost" execute_order="10" active="1"/>
+  <extension from_class="XF\Entity\ProfilePostComment" to_class="fdjs\ProfilePostsModeration\XF\Entity\ProfilePostComment" execute_order="10" active="1"/>
+  <extension from_class="XF\Entity\Warning" to_class="fdjs\ProfilePostsModeration\XF\Entity\Warning" execute_order="10" active="1"/>
+</class_extensions>

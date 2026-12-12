@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<permissions>
+  <permission permission_group_id="profilePost" permission_id="fdjsPpmModerate" permission_type="flag" interface_group_id="profilePostModeratorPermissions" display_order="900"/>
+  <permission permission_group_id="profilePost" permission_id="fdjsPpmViewActions" permission_type="flag" interface_group_id="profilePostModeratorPermissions" display_order="901"/>
+  <permission permission_group_id="profilePost" permission_id="fdjsPpmEditLimit" permission_type="integer" depend_permission_id="editOwn" interface_group_id="profilePostPermissions" display_order="41"/>
+</permissions>
