@@ -64,12 +64,6 @@ Eklentinin ana metinleri İngilizce. Türkçe göstermek için:
 
 Yalnızca bu eklentinin metinleri değişir, Türkçe dil paketinin geri kalanına dokunulmaz. Türkçe dilinin dil kodu `tr-TR` olmalı.
 
-### Yükseltme
-
-Yeni dosyaları eskilerinin üzerine yükle ve *Eklentiler* sayfasında *Yükselt*'e bas. Bütün veriler korunur.
-
-**Türkçe bir forumda 1.x'ten 2.0.0'a yükseltirken:** Ana metinler artık İngilizce. Yükseltmeden sonra Türkçe çeviri dosyasını içe aktar, yoksa eklentinin sayfaları İngilizce görünür.
-
 ## Ayarlar
 
 **İzinler**
