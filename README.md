@@ -10,7 +10,6 @@ It is built for communities where members share contact details, insults or othe
 
 - **Author:** FehmiDogru.js
 - **Add-on ID:** `fdjs/ProfilePostsModeration`
-- **Version:** 2.1.0
 - **Requires:** XenForo 2.3.0+, PHP 7.2+
 
 ---
