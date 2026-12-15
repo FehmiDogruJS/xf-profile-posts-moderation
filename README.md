@@ -2,13 +2,15 @@
 
 **[Türkçe](README.tr.md)** | English
 
+> **[Download the latest version](https://github.com/FehmiDogruJS/xf-profile-posts-moderation/releases/latest)** from *Releases*. Install the zip from there; the files above are the source code.
+
 Members can delete or edit their profile posts and comments, but moderators can still see what was there. Every deletion and edit by a regular member is copied to an audit log where moderators can approve it, warn the member, restore the content or leave a note.
 
 It is built for communities where members share contact details, insults or other disallowed content on profiles and then delete it before a moderator notices.
 
 - **Author:** FehmiDogru.js
 - **Add-on ID:** `fdjs/ProfilePostsModeration`
-- **Version:** 2.0.0
+- **Version:** 2.1.0
 - **Requires:** XenForo 2.3.0+, PHP 7.2+
 
 ---
@@ -52,23 +54,10 @@ It is built for communities where members share contact details, insults or othe
 
 1. Upload the contents of `upload/` to your XenForo root. The files go to `src/addons/fdjs/ProfilePostsModeration/`.
 2. Go to *Admin control panel → Add-ons* and install **Profile Posts Moderation**.
-3. *(Turkish boards)* Import the Turkish translation as described below.
-
-### Turkish translation
-
-The add-on's master phrases are English. To show it in Turkish:
-
-1. Go to *Appearance → Languages → Import*.
-2. Choose `translations/fdjs-ProfilePostsModeration-tr-TR.xml`.
-3. Select **Overwrite language** and pick your existing Turkish language.
-
-Only this add-on's phrases are replaced; the rest of your Turkish language pack is not touched. The language code of your Turkish language must be `tr-TR`.
 
 ### Upgrading
 
 Upload the new files over the old ones and choose *Upgrade* in *Add-ons*. All data is kept.
-
-**Upgrading from 1.x to 2.0.0 on a Turkish board:** the master phrases are now English. Import the Turkish translation file after upgrading, otherwise the add-on's pages will appear in English.
 
 ## Configuration
 
@@ -99,7 +88,7 @@ Uninstalling drops the three add-on tables and removes the add-on's permission e
 
 ## Tests
 
-`tests/detector_test.php` runs the suspicious-content detector against Turkish and English sample texts. It does not need XenForo:
+`tests/detector_test.php` (in this repository; not included in the release zip) runs the suspicious-content detector against Turkish and English sample texts. It does not need XenForo:
 
 ```
 php tests/detector_test.php
